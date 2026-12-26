@@ -2,7 +2,7 @@
 """Write index.json from catalog/*.yaml and the files under fonts/.
 
 Usage: uv run python scripts/build_index.py [--check]
-  --check  fail if index.json is not what the catalog builds (CI runs this).
+  --check  fail if index.json is not what the catalog builds (scripts/check.sh runs this).
 """
 
 from __future__ import annotations
